@@ -1,0 +1,7 @@
+Classroom evidence packet
+Subject: Synthetic beacon observation
+Endpoint: training workstation
+Classification: public demonstration fixture
+Observation: Regular heartbeat followed by a batch of synthetic input events.
+Analyst task: Correlate the request ID with the packet trace and detection timeline.
+
